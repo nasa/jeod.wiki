@@ -2,7 +2,7 @@ Welcome to the jeod wiki!
 
 JEOD v5.2 Errata and Known Issues
 
-* No known issues.
+* Observed on Mac: In the `JeodMemoryTypePreDescriptorDerived` copy constructor, `error: no member named 'exportable' in 'JeodMemoryTypePreDescriptorDerived<Type>'; did you mean 'is_exportable'?`. Recommend renaming the variable, as suggested by the error. This will be fixed in an upcoming release. 
 
 JEOD v5.1 Errata and Known Issues
 
